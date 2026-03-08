@@ -18,70 +18,150 @@ Este repositório contém materiais e respostas para o TDE 01 do curso de Desenv
 
 ## Quizzes
 
-### Quiz 1: Conceitos Básicos
+### Quiz 1
 
-1. **What type of software is Git?**  
+1. **What type of software is Git?**
+   
    Version control
 
-2. **What is one feature that is not a difference between Git and GitHub?**  
+2. **What is one feature that is not a difference between Git and GitHub?**
+   
    Github contains a special terminal on the web to interact with your repository.
 
-3. **What is the best terminal to use across all operating systems?**  
+3. **What is the best terminal to use across all operating systems?**
+   
    Bash
 
-### Quiz 2: Comandos do Terminal
+### Quiz 2
 
-1. **What is the correct command to go back one level?**  
+1. **What is the correct command to go back one level?**
+   
    `cd ..`
 
-2. **How would I create a folder called dir in the terminal?**  
+2. **How would I create a folder called dir in the terminal?**
+   
    `mkdir`
 
-3. **What does ~ stand for in the terminal?**  
+3. **What does ~ stand for in the terminal?**
+   
    The default path
 
-4. **What is the correct command to change directories?**  
+4. **What is the correct command to change directories?**
+   
    `cd`
 
-5. **How are directories removed in the terminal?**  
+5. **How are directories removed in the terminal?**
+   
    `rm -rf dir`
 
-### Quiz 3: Git Básico
+### Quiz 3
 
-1. **What is the HEAD?**  
+1. **What is the HEAD?**
+   
    The currently selected commit
 
-2. **True or False: You can commit as soon as you make changes.**  
+2. **True or False: You can commit as soon as you make changes.**
+   
    False
 
-3. **What does the command 'git add .' do?**  
+3. **What does the command 'git add .' do?**
+   
    Add all files to the staging area
 
-4. **True or False: git rm -f removes the file from the working directory**  
+4. **True or False: git rm -f removes the file from the working directory**
+   
    True
 
-5. **What is the command used to create a new repository?**  
+5. **What is the command used to create a new repository?**
+   
    `git init`
 
-### Quiz 4: Branches
+### Quiz 4
 
-1. **What is the command used to create a new repository?**  
+1. **What is the command used to create a new repository?**
+   
    `git checkout -b name`
 
-2. **True or False: Merging branches weaves all the commits together into one timeline.**  
+2. **True or False: Merging branches weaves all the commits together into one timeline.**
+   
    False
 
-3. **What is a branch?**  
+3. **What is a branch?**
+   
    A chain of commits that does not interfere with other branches.
 
-4. **True or False: You can have multiple HEAD pointers when having more than 1 branch.**  
+4. **True or False: You can have multiple HEAD pointers when having more than 1 branch.**
+ 
    False
 
-5. **Pick one answer that is not a benefit of using branches.**  
+5. **Pick one answer that is not a benefit of using branches.**
+   
    Increase the complexity of your project.
 
+### Quiz 5
+
+1. **True or False: Forking is the same thing as pulling.**
+   
+   False
+
+2. **What is forking?**
+   
+   Cloning a GitHub repository into your own GitHub repositories.
+
+3. **What is the main feature of GitHub?**
+   
+   Allow you to collaborate with others.
+
+4. **What is GitHub?**
+   
+   A Git hosting platform.
+
+5. **True or False: GitHub repositories can be private.**
+   
+   True
+
+### Quiz 6
+
+1. **What is the command used to add a remote origin?**
+   
+   `git remote add origin url`
+
+2. **True or False: git remote -v shows you all of your remote origins.**
+   
+   True
+
+3. **What is a remote origin?**
+   
+   The link to your remote repository.
+
+4. **How many branches can you push at a time to a remote repository?**
+   
+   1
+
+5. **How do you interact with a GitHub repository?**
+   
+   Through a Push/Pull Cycle.
+
+### Quiz 7
+
+1. **True or False: You need an account to use SourceTree.**
+   
+   True
+
+2. **What type of software is SourceTree?**
+   
+   GUI
+
+3. **Pick one answer that is not a benefit of using SourceTree.**
+   
+   Better Performance
+
+4. **True or False: It is very difficult to add remote origins through SourceTree.**
+   
+   True
+
+5. **What does 'Git-flow' do?**
+   
+   Sets up a template for you to use in your repo.
+
 ---
-
-## Conclusão
-
-Este TDE cobre os fundamentos essenciais de Git e comandos do terminal necessários para o desenvolvimento back-end. Para mais informações, consulte os cursos recomendados acima.
