@@ -1,95 +1,87 @@
-# TDE 01 - DESENVOLVIMENTO WEB BACK-END
+# TDE 01 - Desenvolvimento Web Back-End
 
-## CURSOS:
+## Descrição
 
-Git: Become an Expert in Git & GitHub in 4 Hours
+Este repositório contém materiais e respostas para o TDE 01 do curso de Desenvolvimento Web Back-End, focando em conceitos básicos de Git, GitHub e comandos do terminal.
 
-![image](./img/Captura%20de%20tela%202026-03-08%20144846.png)
+## Cursos Recomendados
 
-Git e Github para iniciantes
+### Git: Become an Expert in Git & GitHub in 4 Hours
 
-![image](./img/Captura%20de%20tela%202026-03-08%20151821.png)
+![Curso Git Expert](./img/Captura%20de%20tela%202026-03-08%20144846.png)
 
-<hr>
+### Git e Github para Iniciantes
 
-## QUIZ 1
+![Curso Git Iniciantes](./img/Captura%20de%20tela%202026-03-08%20151821.png)
 
-Question 1 <br>
-What type of software is Git? <br>
-Version control
+---
 
-Question 2 <br>
-What is one feature that is not a difference between Git and GitHub? <br>
-Github contains a spacial terminal on the web to interact with your repository.
+## Quizzes
 
-Question 3 <br>
-What is the best terminal to use across all operating systems? <br>
-Bash
+### Quiz 1: Conceitos Básicos
 
-## QUIZ 2
+1. **What type of software is Git?**  
+   Version control
 
-Question 1 <br>
+2. **What is one feature that is not a difference between Git and GitHub?**  
+   Github contains a special terminal on the web to interact with your repository.
 
-What is the correct command to go back one level? <br>
+3. **What is the best terminal to use across all operating systems?**  
+   Bash
 
-cd ..
+### Quiz 2: Comandos do Terminal
 
-Question 2 <br>
-How would I create a folder called dir in the terminal? <br>
-mkdir
+1. **What is the correct command to go back one level?**  
+   `cd ..`
 
-Question 3 <br>
-What does ~ stand for in the terminal?  <br>
-The default path 
+2. **How would I create a folder called dir in the terminal?**  
+   `mkdir`
 
-Question 4 <br>
-What is the correct command to change directories?<br>
-cd
+3. **What does ~ stand for in the terminal?**  
+   The default path
 
-Question 5 <br>
-How are directories removed in the terminal?<br>
-rm -rf dir
+4. **What is the correct command to change directories?**  
+   `cd`
 
-## QUIZ 3
+5. **How are directories removed in the terminal?**  
+   `rm -rf dir`
 
-Question 1 <br>
-What is the HEAD?<br>
-The currently selected commit
+### Quiz 3: Git Básico
 
-Question 2 <br>
-True or False: You can commit as soon as you make changes.<br>
-False
+1. **What is the HEAD?**  
+   The currently selected commit
 
-Question 3<br>
-what does the command 'git add .' do?<br>
-Add all files to the staging area<br>
+2. **True or False: You can commit as soon as you make changes.**  
+   False
 
-Question 4 <br>
-True or False: git rm -f removes the file from the working directory<br>
-True
+3. **What does the command 'git add .' do?**  
+   Add all files to the staging area
 
-Question 5<br>
-What is the command used to create a new repository?<br>
-git init
+4. **True or False: git rm -f removes the file from the working directory**  
+   True
 
-## Quiz 4
+5. **What is the command used to create a new repository?**  
+   `git init`
 
-Question 1<br>
-What is the command used to create a new repository?<br>
-git checkout -b name
+### Quiz 4: Branches
 
-Question 2<br>
-True or False: Merging branches weaves all the commits together into one timeline.<br>
-False
+1. **What is the command used to create a new repository?**  
+   `git checkout -b name`
 
-Question 3<br>
-What is a branch?<br>
-A chain of commits that does not interfere with other branches.
+2. **True or False: Merging branches weaves all the commits together into one timeline.**  
+   False
 
-Question 4<br>
-True or False: You can have multiple HEAD pointers when having more than 1 branch.<br>
-False
+3. **What is a branch?**  
+   A chain of commits that does not interfere with other branches.
 
-Question 5 <br>
-Pick one answer that is not a benifit of using branches.<br>
-Increase the complexity of your project.
+4. **True or False: You can have multiple HEAD pointers when having more than 1 branch.**  
+   False
+
+5. **Pick one answer that is not a benefit of using branches.**  
+   Increase the complexity of your project.
+
+---
+
+## Conclusão
+
+Este TDE cobre os fundamentos essenciais de Git e comandos do terminal necessários para o desenvolvimento back-end. Para mais informações, consulte os cursos recomendados acima.
